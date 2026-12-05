@@ -1,4 +1,4 @@
 interface:
-  display_name: "价值流与智能体分析"
-  short_description: "用价值流定位业务瓶颈，用智能体闭环设计具体实现与验证"
-  default_prompt: "用 $value-agent-analysis 分析这个方案，给出价值链、具体技术实现和首个验证实验。"
+  display_name: "Value Agent Analysis · 通用智能系统分析"
+  short_description: "从价值流、智能实现与综合评估分析和设计智能系统"
+  default_prompt: "用 $value-agent-analysis 分析这个智能系统，给出七环节价值链、四模块技术架构、业务与技术各四类评估指标，以及首个验证闭环。"

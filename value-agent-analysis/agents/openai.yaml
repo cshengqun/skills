@@ -1,4 +1,4 @@
 interface:
   display_name: "Value Agent Analysis · 通用智能系统分析"
   short_description: "从价值流、智能实现与综合评估分析和设计智能系统"
-  default_prompt: "用 $value-agent-analysis 分析这个智能系统，给出七环节价值链、四模块技术架构、业务与技术各四类评估指标，以及首个验证闭环。"
+  default_prompt: "用 $value-agent-analysis 分析这个智能系统，给出七环节价值链、四模块技术架构、业务、效果、技术三维评估指标，以及首个验证闭环。"
